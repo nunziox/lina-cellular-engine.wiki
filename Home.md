@@ -9,16 +9,17 @@ Clone, create the branch and make the pull request.
 
 ## How to clone
 
-git clone https://github.com/nunziox/lina-cellular-engine
+`git clone https://github.com/nunziox/lina-cellular-engine`
 
 ## How to run
 
-python main.py
+`python main.py`
 
 You may need to install pygame in you enviroment.
+
 If it's the case:
 
-pip install pygame
+`pip install pygame`
 
 
 
