@@ -2,9 +2,10 @@
 
 Lina is a cellular automata engine.
 
-Lina actually implement only one Evolution Model, The Conway's Game Of Life and I am trying to implement
-others cellular evolution model.
+Lina actually implement only one Evolution Model, The Conway's Game Of Life!
+I will write others cellular evolution model.
 
+## How to define a new evolution model 
 Every contribution is well accepted.
 
 ## How to clone
