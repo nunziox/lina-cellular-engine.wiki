@@ -5,7 +5,7 @@ Lina is a cellular automata engine.
 Lina actually implement only one Evolution Model, The Conway's Game Of Life!
 
 ## How to define a new evolution model 
-Every contribution is well accepted.
+Clone, create the branch and make the pull request.
 
 ## How to clone
 
