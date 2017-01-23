@@ -1,0 +1,31 @@
+# Lina Cellular Engine
+
+Lina is a cellular automata engine.
+
+Lina actually implement only one Evolution Model, The Conway's Game Of Life and I am trying to implement
+others cellular evolution model.
+
+Every contribution is well accepted.
+
+## How to clone
+
+git clone https://github.com/nunziox/lina-cellular-engine
+
+## How to run
+
+python main.py
+
+You may need to install pygame in you enviroment.
+If it's the case:
+
+pip install pygame
+
+
+
+
+
+
+
+
+
+ 
