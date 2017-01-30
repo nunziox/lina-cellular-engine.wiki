@@ -59,11 +59,11 @@ if __name__ == "__main__":
 ```
 
 The CellularGrid constructor accepts the folloiwng arguments:
-    - Controller (The class that implements the call back functions called by the Controller)
-    - Evolution model the evolution model (e.g. the Game of Life evolution model)
-    - Scale: the scale factor of each pixel
-    - Fps:   the number of frame for seconds (how many time in a second your loop function inside the
-                                              controller will be called)
+     
+* Controller (The class that implements the call back functions called by the Controller)
+* Evolution model the evolution model (e.g. the Game of Life evolution model)
+* Scale: the scale factor of each pixel
+* Fps:   the number of frame for seconds (how many time in a second your loop function inside the controller will be called)
 
 
 
