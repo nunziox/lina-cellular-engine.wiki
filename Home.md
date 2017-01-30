@@ -21,14 +21,22 @@ If it's the case:
 
 `pip install pygame`
 
-1) Define a new Contructor class ad shown below:
+## How to create your own app using liblina
+
+1) Import liblina
+
+```python
+from liblina import GOLEvolutionModel, CellularGrid
+```
+
+2) Create your Controller class as shown below:
 
 ```python
 class Controller:
   #
   # Patterns
   #
-  PT_PATTERN1        = [[0,1], [1,2]]
+  PT_PATTERN1        = [[0,1], [1,2],, [1,3]]
 
   #
   # Use this method to init your variables
@@ -49,7 +57,7 @@ class Controller:
     pass
 ```
 
-2) Start the liblina engine inside your main function as shown below:
+3) Start liblina engine inside your main function as shown below:
 
 ```python
 if __name__ == "__main__":
@@ -65,10 +73,29 @@ The CellularGrid constructor accepts the folloiwng arguments:
 * Scale: the scale factor of each pixel
 * Fps:   the number of frame for seconds (how many time in a second your loop function inside the controller will be called)
 
+4) Define your initial pattern as a list of points (e.g. PT_PATTERN1 in the Controller class)
 
+```python
+PT_PATTERN1        = [[0,1], [1,2],, [1,3]]
+```
 
+5) Call the render and evolve function inside the loop method as shown before:
 
+```python
+def loop(self, parent):
+  parent.render()
+  parent.evolve()
+```
 
+6) Define the patter that you would like to use inside your init function:
+```python
+  def init(self, parent):
+    self.scene = [Controller.PT_PATTERN1]
+    parent.setPattern(self.scene[0], parent.getPatternCenterPosition(self.scene[0]))
+```
+
+Look at the main.py file for a more complex example.  
+ 
 
 
 
