@@ -40,8 +40,8 @@ If it's the case:
   `#`
   `# This method is called by liblina engine each 1/FPS seconds.`
   `#`
-  `def loop(self, parent):`
-    `pass`
+   `def loop(self, parent):`
+     `pass`
 
   `#`
   `# This method is called by liblina engine each time a new key press event occurs.`
